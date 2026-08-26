@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinese Cuisine Menu - ZAIKA</title>
+    <link rel="stylesheet" href="newmain.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <header id="nav">
+        <nav id="navbar">
+            <div class="logo">
+                <a href="index.html" style="font-size: 1.8rem; font-weight: bold; color: #FFA07A; text-decoration: none;">ZAIKA</a>
+            </div>
+            <ul>
+                <li class="item"><a href="index.html">Home</a></li>
+                <li class="item"><a href="cuisines.html" style="background-color: var(--primary-color); border-radius: 5px;">Menu</a></li>
+                <li class="item"><a href="services.html">Services</a></li>
+                <li class="item"><a href="aboutus.html">About Us</a></li>
+                <li class="item"><a href="contactus.html">Contact Us</a></li>
+                <li class="item"><a href="login.html">Login</a></li>
+                <li class="item">
+                    <a href="#" id="cart-toggle-btn" style="position: relative;">
+                        🛒 Cart <span id="cart-count-badge" style="background: #C5561A; color: #fff; border-radius: 50%; padding: 2px 7px; font-size: 0.8rem; margin-left: 4px;">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div style="text-align: center; padding: 40px 20px 20px;">
+        <h1 style="color: #FFA07A; font-size: 2.8rem;">Chinese Cuisine Menu</h1>
+        <p style="color: #ccc; font-size: 1.2rem;">Authentic Asian delicacies and wok specialties</p>
+    </div>
+
+    <section class="menu-category" style="margin-top: 20px;">
+        <div class="menu-items">
+
+            <div class="menu-item">
+                <img src="friedrice.jpeg" alt="Fried Rice">
+                <h3>Fried Rice</h3>
+                <span class="price">1500 PKR</span>
+                <button class="add-to-cart" data-item="Fried Rice" data-price="1500">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="chowmin.jpeg" alt="Chowmin">
+                <h3>Chowmin</h3>
+                <span class="price">1400 PKR</span>
+                <button class="add-to-cart" data-item="Chowmin" data-price="1400">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="steamedbuns.jpeg" alt="Steamed Buns">
+                <h3>Steamed Buns</h3>
+                <span class="price">1700 PKR</span>
+                <button class="add-to-cart" data-item="Steamed Buns" data-price="1700">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="kungpaochicken.jpeg" alt="Kung Pao Chicken">
+                <h3>Kung Pao Chicken</h3>
+                <span class="price">3500 PKR</span>
+                <button class="add-to-cart" data-item="Kung Pao Chicken" data-price="3500">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="eggtarts.jpeg" alt="Egg Tarts">
+                <h3>Egg Tarts</h3>
+                <span class="price">500 PKR</span>
+                <button class="add-to-cart" data-item="Egg Tarts" data-price="500">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="shumai.jpeg" alt="Shumai">
+                <h3>Shumai</h3>
+                <span class="price">3500 PKR</span>
+                <button class="add-to-cart" data-item="Shumai" data-price="3500">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="hotandsoursoop.jpeg" alt="Hot and Sour Soup">
+                <h3>Hot and Sour Soup</h3>
+                <span class="price">800 PKR</span>
+                <button class="add-to-cart" data-item="Hot and Sour Soup" data-price="800">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="mangopudding.jpeg" alt="Mango Pudding">
+                <h3>Mango Pudding</h3>
+                <span class="price">1000 PKR</span>
+                <button class="add-to-cart" data-item="Mango Pudding" data-price="1000">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="bubbletea.jpeg" alt="Bubble Tea">
+                <h3>Bubble Tea</h3>
+                <span class="price">900 PKR</span>
+                <button class="add-to-cart" data-item="Bubble Tea" data-price="900">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="hotpot.jpg" alt="Hotpot">
+                <h3>Hotpot Special</h3>
+                <span class="price">6500 PKR</span>
+                <button class="add-to-cart" data-item="Hotpot Special" data-price="6500">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 25px 0; background-color: rgba(0, 0, 0, 0.9); color: var(--secondary-color); margin-top: 50px;">
+        <p>&copy; 2026 ZAIKA Food Delights. All Rights Reserved.</p>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+</html>

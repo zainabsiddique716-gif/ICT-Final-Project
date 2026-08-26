@@ -1,0 +1,106 @@
+/* style.css */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Barriecito', cursive;
+    background: url('background_login.jpg');
+}
+
+.login-container {
+    width: 350px;
+    padding: 25px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+h2 {
+    color: #d78e27; /* Tomato red */
+    margin-top: 0;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+p {
+    color: #da951e; /* Fresh green */
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #f0a910;
+    border-radius: 5px;
+    font-size: 1em;
+    outline: none;
+    font-family: 'Barriecito', cursive;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #da8319; /* Tomato red */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #ed7f09; /* Deeper red for hover effect */
+}
+
+.google-btn {
+    background-color: #f4b400; /* Google-inspired yellow */
+}
+
+.google-btn:hover {
+    background-color: #e1a300; /* Darker yellow for hover */
+}
+
+label {
+    display: block;
+    text-align: left;
+    color: #d87e16; /* Fresh green for labels */
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+
+p {
+    margin: 12px 0;
+    font-weight: bold;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('login.jpg'); /* Replace 'background.jpg' with your image file */
+    background-size: cover; /* Ensures the image covers the entire page */
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; /* Prevents image repetition */
+    background-attachment: fixed; /* Makes the background fixed during scrolling */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.contact-container {
+    background-color: rgba(255, 255, 255, 0.9); /* Adds a white background with slight transparency */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    text-align: center;
+}

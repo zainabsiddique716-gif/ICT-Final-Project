@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drinks & Beverages Menu - ZAIKA</title>
+    <link rel="stylesheet" href="newmain.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <header id="nav">
+        <nav id="navbar">
+            <div class="logo">
+                <a href="index.html" style="font-size: 1.8rem; font-weight: bold; color: #FFA07A; text-decoration: none;">ZAIKA</a>
+            </div>
+            <ul>
+                <li class="item"><a href="index.html">Home</a></li>
+                <li class="item"><a href="cuisines.html" style="background-color: var(--primary-color); border-radius: 5px;">Menu</a></li>
+                <li class="item"><a href="services.html">Services</a></li>
+                <li class="item"><a href="aboutus.html">About Us</a></li>
+                <li class="item"><a href="contactus.html">Contact Us</a></li>
+                <li class="item"><a href="login.html">Login</a></li>
+                <li class="item">
+                    <a href="#" id="cart-toggle-btn" style="position: relative;">
+                        🛒 Cart <span id="cart-count-badge" style="background: #C5561A; color: #fff; border-radius: 50%; padding: 2px 7px; font-size: 0.8rem; margin-left: 4px;">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div style="text-align: center; padding: 40px 20px 20px;">
+        <h1 style="color: #FFA07A; font-size: 2.8rem;">Drinks & Beverages Menu</h1>
+        <p style="color: #ccc; font-size: 1.2rem;">Refreshing juices, shakes, coffees, and hot teas</p>
+    </div>
+
+    <section class="menu-category" style="margin-top: 20px;">
+        <div class="menu-items">
+
+            <div class="menu-item">
+                <img src="orangejuice.jpeg" alt="Orange Juice">
+                <h3>Fresh Orange Juice</h3>
+                <span class="price">500 PKR</span>
+                <button class="add-to-cart" data-item="Fresh Orange Juice" data-price="500">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="pineapplejuice.jpeg" alt="Pineapple Juice">
+                <h3>Fresh Pineapple Juice</h3>
+                <span class="price">1000 PKR</span>
+                <button class="add-to-cart" data-item="Fresh Pineapple Juice" data-price="1000">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="mintmargareta.jpeg" alt="Mint Margareta">
+                <h3>Chilled Mint Margareta</h3>
+                <span class="price">400 PKR</span>
+                <button class="add-to-cart" data-item="Chilled Mint Margareta" data-price="400">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="lattecoffe.jpeg" alt="Latte Coffee">
+                <h3>Latte Coffee</h3>
+                <span class="price">1500 PKR</span>
+                <button class="add-to-cart" data-item="Latte Coffee" data-price="1500">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="americano.jpeg" alt="Americano Coffee">
+                <h3>Americano Coffee</h3>
+                <span class="price">1700 PKR</span>
+                <button class="add-to-cart" data-item="Americano Coffee" data-price="1700">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="vanilashake.jpeg" alt="Vanilla Milkshake">
+                <h3>Vanilla Milkshake</h3>
+                <span class="price">1000 PKR</span>
+                <button class="add-to-cart" data-item="Vanilla Milkshake" data-price="1000">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="mangosmootie.jpeg" alt="Mango Smoothie">
+                <h3>Mango Smoothie</h3>
+                <span class="price">1000 PKR</span>
+                <button class="add-to-cart" data-item="Mango Smoothie" data-price="1000">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="greentea.jpeg" alt="Green Tea">
+                <h3>Jasmine Green Tea</h3>
+                <span class="price">1000 PKR</span>
+                <button class="add-to-cart" data-item="Jasmine Green Tea" data-price="1000">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="karakchai.jpeg" alt="Karak Chai">
+                <h3>Special Karak Chai</h3>
+                <span class="price">350 PKR</span>
+                <button class="add-to-cart" data-item="Special Karak Chai" data-price="350">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="roohafza.jpeg" alt="Rooh Afza">
+                <h3>Chilled Rooh Afza</h3>
+                <span class="price">300 PKR</span>
+                <button class="add-to-cart" data-item="Chilled Rooh Afza" data-price="300">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 25px 0; background-color: rgba(0, 0, 0, 0.9); color: var(--secondary-color); margin-top: 50px;">
+        <p>&copy; 2026 ZAIKA Food Delights. All Rights Reserved.</p>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+</html>

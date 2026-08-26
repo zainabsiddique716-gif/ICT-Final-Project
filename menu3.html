@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Italian Cuisine Menu - ZAIKA</title>
+    <link rel="stylesheet" href="newmain.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <header id="nav">
+        <nav id="navbar">
+            <div class="logo">
+                <a href="index.html" style="font-size: 1.8rem; font-weight: bold; color: #FFA07A; text-decoration: none;">ZAIKA</a>
+            </div>
+            <ul>
+                <li class="item"><a href="index.html">Home</a></li>
+                <li class="item"><a href="cuisines.html" style="background-color: var(--primary-color); border-radius: 5px;">Menu</a></li>
+                <li class="item"><a href="services.html">Services</a></li>
+                <li class="item"><a href="aboutus.html">About Us</a></li>
+                <li class="item"><a href="contactus.html">Contact Us</a></li>
+                <li class="item"><a href="login.html">Login</a></li>
+                <li class="item">
+                    <a href="#" id="cart-toggle-btn" style="position: relative;">
+                        🛒 Cart <span id="cart-count-badge" style="background: #C5561A; color: #fff; border-radius: 50%; padding: 2px 7px; font-size: 0.8rem; margin-left: 4px;">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div style="text-align: center; padding: 40px 20px 20px;">
+        <h1 style="color: #FFA07A; font-size: 2.8rem;">Italian Cuisine Menu</h1>
+        <p style="color: #ccc; font-size: 1.2rem;">Delicious hand-crafted pizzas, pastas, and breads</p>
+    </div>
+
+    <section class="menu-category" style="margin-top: 20px;">
+        <div class="menu-items">
+
+            <div class="menu-item">
+                <img src="spaghetti.jpeg" alt="Spaghetti">
+                <h3>Spaghetti Bolognese</h3>
+                <span class="price">1000 PKR</span>
+                <button class="add-to-cart" data-item="Spaghetti Bolognese" data-price="1000">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="lasagne.jpeg" alt="Lasagne">
+                <h3>Cheesy Lasagne</h3>
+                <span class="price">1000 PKR</span>
+                <button class="add-to-cart" data-item="Cheesy Lasagne" data-price="1000">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="whitesausepasta.jpeg" alt="White Sauce Pasta">
+                <h3>White Sauce Pasta</h3>
+                <span class="price">1200 PKR</span>
+                <button class="add-to-cart" data-item="White Sauce Pasta" data-price="1200">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="italianpizza.jpeg" alt="Italian Pizza">
+                <h3>Italian Thin Crust Pizza</h3>
+                <span class="price">2500 PKR</span>
+                <button class="add-to-cart" data-item="Italian Thin Crust Pizza" data-price="2500">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="carpaccio.jpeg" alt="Beef Carpaccio">
+                <h3>Beef Carpaccio</h3>
+                <span class="price">2000 PKR</span>
+                <button class="add-to-cart" data-item="Beef Carpaccio" data-price="2000">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="focaccia.jpeg" alt="Focaccia Bread">
+                <h3>Focaccia Bread</h3>
+                <span class="price">500 PKR</span>
+                <button class="add-to-cart" data-item="Focaccia Bread" data-price="500">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 25px 0; background-color: rgba(0, 0, 0, 0.9); color: var(--secondary-color); margin-top: 50px;">
+        <p>&copy; 2026 ZAIKA Food Delights. All Rights Reserved.</p>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+</html>

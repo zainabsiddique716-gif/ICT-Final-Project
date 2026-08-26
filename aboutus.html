@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - ZAIKA</title>
+    <link rel="stylesheet" href="newmain.css">
+    <link rel="stylesheet" href="aboutus.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="nav">
+        <nav id="navbar">
+            <div class="logo">
+                <a href="index.html" style="font-size: 1.8rem; font-weight: bold; color: #FFA07A; text-decoration: none;">ZAIKA</a>
+            </div>
+            <ul>
+                <li class="item"><a href="index.html">Home</a></li>
+                <li class="item"><a href="cuisines.html">Menu</a></li>
+                <li class="item"><a href="services.html">Services</a></li>
+                <li class="item"><a href="aboutus.html" style="background-color: var(--primary-color); border-radius: 5px;">About Us</a></li>
+                <li class="item"><a href="contactus.html">Contact Us</a></li>
+                <li class="item"><a href="login.html">Login</a></li>
+                <li class="item">
+                    <a href="#" id="cart-toggle-btn" style="position: relative;">
+                        🛒 Cart <span id="cart-count-badge" style="background: #C5561A; color: #fff; border-radius: 50%; padding: 2px 7px; font-size: 0.8rem; margin-left: 4px;">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Header Hero -->
+    <div class="header" style="background-image: url('final_background_pic.jpg');">
+        <div class="header-content">
+            <h1>About ZAIKA</h1>
+            <p>Bringing authentic flavors, passion, and perfection to your plate.</p>
+        </div>
+    </div>
+
+    <!-- Main About Us Content -->
+    <div class="about-container">
+        
+        <div class="about-section">
+            <div class="about-text">
+                <h2>Our Mission</h2>
+                <p>At ZAIKA, our mission is to redefine online food ordering by connecting food lovers with authentic, hygiene-first, chef-curated meals. Whether you craving traditional Pakistani karahi, Italian gourmet pasta, or sizzling fast food, we deliver restaurant perfection directly to your home.</p>
+            </div>
+            <img src="restaurant.jpg" alt="ZAIKA Restaurant" class="about-image">
+        </div>
+
+        <div class="about-section reverse">
+            <div class="about-text">
+                <h2>Why ZAIKA Stands Out</h2>
+                <ul>
+                    <li><strong>Fresh & Handpicked Ingredients:</strong> Only the finest local produce and spices.</li>
+                    <li><strong>Master Culinary Team:</strong> Expert chefs trained in authentic global cuisines.</li>
+                    <li><strong>Ultra-Fast Delivery:</strong> Temperature-controlled packaging for piping hot food.</li>
+                    <li><strong>100% Satisfaction:</strong> Guaranteed quality in every single bite.</li>
+                </ul>
+            </div>
+            <img src="food_ordering.jpg" alt="Food Ordering" class="about-image">
+        </div>
+
+        <div class="about-section" style="flex-direction: column; text-align: center;">
+            <h2 style="font-size: 2.5rem; color: var(--secondary-color); margin-bottom: 30px;">Meet Our Founding Leadership</h2>
+            <div class="owner-container" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 30px;">
+                
+                <div class="owner" style="background: rgba(255,255,255,0.05); padding: 20px; border-radius: 12px; max-width: 260px;">
+                    <img src="zainab_siddique.jpg" alt="Zainab Siddique" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary-color); margin-bottom: 15px;">
+                    <h3 style="color: var(--secondary-color);">Zainab Siddique</h3>
+                    <p style="font-size: 0.95rem; color: #ddd;">Business Strategist & Quality Assurance Lead ensuring flawless dining standards.</p>
+                </div>
+
+                <div class="owner" style="background: rgba(255,255,255,0.05); padding: 20px; border-radius: 12px; max-width: 260px;">
+                    <img src="malaika.jpg" alt="Malaika Imdad" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary-color); margin-bottom: 15px;">
+                    <h3 style="color: var(--secondary-color);">Malaika Imdad</h3>
+                    <p style="font-size: 0.95rem; color: #ddd;">Master Chef & Recipe Specialist bringing fusion delicacies to life.</p>
+                </div>
+
+                <div class="owner" style="background: rgba(255,255,255,0.05); padding: 20px; border-radius: 12px; max-width: 260px;">
+                    <img src="farhan.jpg" alt="Farhan Shahid" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary-color); margin-bottom: 15px;">
+                    <h3 style="color: var(--secondary-color);">Farhan Shahid</h3>
+                    <p style="font-size: 0.95rem; color: #ddd;">Operations & Hospitality Lead dedicated to customer satisfaction.</p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; 2026 ZAIKA Food Delights. All Rights Reserved.</p>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>

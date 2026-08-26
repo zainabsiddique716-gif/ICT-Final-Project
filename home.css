@@ -1,0 +1,103 @@
+/* General Reset and Variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #C5561A;
+    --secondary-color: #FFA07A;
+    --text-color: #ffffff;
+    --bg-dark: rgba(0, 0, 0, 0.7);
+}
+
+/* Body Styling */
+body {
+    font-family: 'Bree Serif', serif;
+    background-color: #121212; /* Dark background for contrast */
+    color: var(--text-color);
+}
+
+/* Main Header Styling */
+header {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    text-align: center;
+    padding: 40px;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+
+/* Cuisine Section Styling */
+.cuisines-container {
+    text-align: center;
+    padding: 40px;
+    background-color: var(--bg-dark);
+}
+
+.cuisines-container h2 {
+    font-size: 3rem;
+    margin-bottom: 30px;
+    color: var(--secondary-color);
+}
+
+/* Cuisine List Styling */
+.cuisines-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    gap: 20px; /* Adds space between items */
+    align-items: center; /* Centers buttons */
+}
+
+.cuisine-item {
+    width: 100%;
+    max-width: 300px; /* Ensures buttons are not too wide */
+    text-align: center;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    font-size: 1.5rem;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background-color: var(--secondary-color);
+    transform: scale(1.05);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    header p {
+        font-size: 1.2rem;
+    }
+
+    .cuisines-container h2 {
+        font-size: 2.5rem;
+    }
+
+    .cuisines-list {
+        padding: 0 20px; /* Add padding on smaller screens */
+    }
+}

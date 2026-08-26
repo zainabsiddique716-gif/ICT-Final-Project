@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistani Cuisine Menu - ZAIKA</title>
+    <link rel="stylesheet" href="newmain.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <header id="nav">
+        <nav id="navbar">
+            <div class="logo">
+                <a href="index.html" style="font-size: 1.8rem; font-weight: bold; color: #FFA07A; text-decoration: none;">ZAIKA</a>
+            </div>
+            <ul>
+                <li class="item"><a href="index.html">Home</a></li>
+                <li class="item"><a href="cuisines.html" style="background-color: var(--primary-color); border-radius: 5px;">Menu</a></li>
+                <li class="item"><a href="services.html">Services</a></li>
+                <li class="item"><a href="aboutus.html">About Us</a></li>
+                <li class="item"><a href="contactus.html">Contact Us</a></li>
+                <li class="item"><a href="login.html">Login</a></li>
+                <li class="item">
+                    <a href="#" id="cart-toggle-btn" style="position: relative;">
+                        🛒 Cart <span id="cart-count-badge" style="background: #C5561A; color: #fff; border-radius: 50%; padding: 2px 7px; font-size: 0.8rem; margin-left: 4px;">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div style="text-align: center; padding: 40px 20px 20px;">
+        <h1 style="color: #FFA07A; font-size: 2.8rem;">Pakistani Cuisine Menu</h1>
+        <p style="color: #ccc; font-size: 1.2rem;">Authentic flavors and rich Pakistani heritage dishes</p>
+    </div>
+
+    <section class="menu-category" style="margin-top: 20px;">
+        <div class="menu-items">
+
+            <div class="menu-item">
+                <img src="seekh.jpg" alt="Seekh Kabab">
+                <h3>Seekh Kabab</h3>
+                <span class="price">350 PKR</span>
+                <button class="add-to-cart" data-item="Seekh Kabab" data-price="350">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="sindhi.jpg" alt="Sindhi Biryani">
+                <h3>Sindhi Biryani</h3>
+                <span class="price">400 PKR</span>
+                <button class="add-to-cart" data-item="Sindhi Biryani" data-price="400">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="karahi.jpg" alt="Mutton Korma">
+                <h3>Mutton Korma</h3>
+                <span class="price">1350 PKR</span>
+                <button class="add-to-cart" data-item="Mutton Korma" data-price="1350">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="nihari.jpg" alt="Beef Nihari">
+                <h3>Beef Nihari</h3>
+                <span class="price">2550 PKR</span>
+                <button class="add-to-cart" data-item="Beef Nihari" data-price="2550">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="daal_chawal.jpg" alt="Daal Chawal">
+                <h3>Daal Chawal</h3>
+                <span class="price">350 PKR</span>
+                <button class="add-to-cart" data-item="Daal Chawal" data-price="350">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="golgapy.jpg" alt="Gol Gappy">
+                <h3>Gol Gappy</h3>
+                <span class="price">300 PKR</span>
+                <button class="add-to-cart" data-item="Gol Gappy" data-price="300">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="pulao.jpg" alt="Chicken Pulao">
+                <h3>Chicken Pulao</h3>
+                <span class="price">800 PKR</span>
+                <button class="add-to-cart" data-item="Chicken Pulao" data-price="800">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="pakory.jpg" alt="Mix Pakora">
+                <h3>Mix Pakora</h3>
+                <span class="price">300 PKR</span>
+                <button class="add-to-cart" data-item="Mix Pakora" data-price="300">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="channychat.jpg" alt="Channa Chaat">
+                <h3>Channa Chaat</h3>
+                <span class="price">400 PKR</span>
+                <button class="add-to-cart" data-item="Channa Chaat" data-price="400">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="bhindi.jpg" alt="Bhindi Masala">
+                <h3>Bhindi Masala</h3>
+                <span class="price">350 PKR</span>
+                <button class="add-to-cart" data-item="Bhindi Masala" data-price="350">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="white_karahi.jpg" alt="White Karahi">
+                <h3>White Karahi</h3>
+                <span class="price">1300 PKR</span>
+                <button class="add-to-cart" data-item="White Karahi" data-price="1300">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="saag.jpg" alt="Sarson Ka Saag">
+                <h3>Sarson Ka Saag</h3>
+                <span class="price">600 PKR</span>
+                <button class="add-to-cart" data-item="Sarson Ka Saag" data-price="600">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="palak_gosht.jpg" alt="Palak Gosht">
+                <h3>Palak Gosht</h3>
+                <span class="price">800 PKR</span>
+                <button class="add-to-cart" data-item="Palak Gosht" data-price="800">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="breakfast.jpg" alt="Halwa Puri Breakfast Platter">
+                <h3>Breakfast Platter</h3>
+                <span class="price">250 PKR</span>
+                <button class="add-to-cart" data-item="Breakfast Platter" data-price="250">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="naan_channy.jpg" alt="Naan Channy">
+                <h3>Naan Channy</h3>
+                <span class="price">350 PKR</span>
+                <button class="add-to-cart" data-item="Naan Channy" data-price="350">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="paye.jpg" alt="Mutton Paye">
+                <h3>Mutton Paye</h3>
+                <span class="price">2000 PKR</span>
+                <button class="add-to-cart" data-item="Mutton Paye" data-price="2000">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="sheer.jpg" alt="Sheer Khurma">
+                <h3>Sheer Khurma</h3>
+                <span class="price">640 PKR</span>
+                <button class="add-to-cart" data-item="Sheer Khurma" data-price="640">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="halwa.jpg" alt="Halwa">
+                <h3>Suji Halwa</h3>
+                <span class="price">370 PKR</span>
+                <button class="add-to-cart" data-item="Suji Halwa" data-price="370">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="gulab_jamun.jpg" alt="Gulab Jamun">
+                <h3>Gulab Jamun</h3>
+                <span class="price">450 PKR</span>
+                <button class="add-to-cart" data-item="Gulab Jamun" data-price="450">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="shahi.jpg" alt="Shahi Tukry">
+                <h3>Shahi Tukry</h3>
+                <span class="price">500 PKR</span>
+                <button class="add-to-cart" data-item="Shahi Tukry" data-price="500">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="gajar.jpg" alt="Gajar Ka Halwa">
+                <h3>Gajar Ka Halwa</h3>
+                <span class="price">1000 PKR</span>
+                <button class="add-to-cart" data-item="Gajar Ka Halwa" data-price="1000">Add to Cart</button>
+            </div>
+
+            <div class="menu-item">
+                <img src="kheer.jpg" alt="Zafrani Kheer">
+                <h3>Zafrani Kheer</h3>
+                <span class="price">800 PKR</span>
+                <button class="add-to-cart" data-item="Zafrani Kheer" data-price="800">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 25px 0; background-color: rgba(0, 0, 0, 0.9); color: var(--secondary-color); margin-top: 50px;">
+        <p>&copy; 2026 ZAIKA Food Delights. All Rights Reserved.</p>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+</html>

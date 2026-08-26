@@ -1,0 +1,90 @@
+/* General Reset and Variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #C5561A;     /* Warm primary tone */
+    --secondary-color: #FFA07A;    /* Complementary color */
+    --text-color: #ffffff;         /* White text for contrast */
+    --box-bg: #1e1e1e;             /* Dark background for service boxes */
+    --box-hover-bg: #C5561A;       /* Hover background */
+}
+
+/* Body Styling */
+body {
+    font-family: 'Bree Serif', serif;
+    background-color: #121212;     /* Dark theme for consistency */
+    color: var(--text-color);
+    padding: 20px;
+}
+
+/* Container Styling */
+.services-container {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.h-primary {
+    font-size: 8rem;
+    margin-bottom: 20px;
+    color: var(--secondary-color);
+}
+
+/* Services Grid */
+#services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* Service Box Styling */
+.box {
+    background-color: var(--box-bg);
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    text-align: center;
+}
+
+.box:hover {
+    transform: translateY(-10px);      /* Lift effect on hover */
+    background-color: var(--box-hover-bg);
+}
+
+.box img {
+    width: 100%;                        /* Responsive images */
+    height: 200px;
+    object-fit: cover;                  /* Maintain aspect ratio, fill container */
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.h-secondary {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: var(--secondary-color);
+}
+
+.center {
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #services {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box {
+        width: 90%;
+    }
+}

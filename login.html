@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - ZAIKA</title>
+    <link rel="stylesheet" href="newmain.css">
+    <link rel="stylesheet" href="login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Barriecito&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="nav" style="width:100%; position:fixed; top:0; left:0; z-index:100;">
+        <nav id="navbar">
+            <div class="logo">
+                <a href="index.html" style="font-size: 1.8rem; font-weight: bold; color: #FFA07A; text-decoration: none;">ZAIKA</a>
+            </div>
+            <ul>
+                <li class="item"><a href="index.html">Home</a></li>
+                <li class="item"><a href="cuisines.html">Menu</a></li>
+                <li class="item"><a href="services.html">Services</a></li>
+                <li class="item"><a href="aboutus.html">About Us</a></li>
+                <li class="item"><a href="contactus.html">Contact Us</a></li>
+                <li class="item"><a href="login.html" style="background-color: var(--primary-color); border-radius: 5px;">Login</a></li>
+                <li class="item">
+                    <a href="#" id="cart-toggle-btn" style="position: relative;">
+                        🛒 Cart <span id="cart-count-badge" style="background: #C5561A; color: #fff; border-radius: 50%; padding: 2px 7px; font-size: 0.8rem; margin-left: 4px;">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div style="min-height:100vh; display:flex; align-items:center; justify-content:center; padding-top:80px; width:100%;">
+        <div class="login-container">
+            <form id="login-form">
+                <h2>Welcome Back!</h2>
+                <p>Please log in to continue</p>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="enter your email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="enter password" required>
+
+                <button type="button" onclick="loginWithEmail()">Log in with Email</button>
+
+                <p style="color:#666; margin:10px 0;">or</p>
+
+                <button type="button" class="google-btn" onclick="loginWithGoogle()">Log in with Google</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

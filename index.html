@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAIKA - Restaurant & Online Food Delivery</title>
+    <link rel="stylesheet" href="newmain.css">
+</head>
+<body>
+    <header id="nav">
+        <nav id="navbar">
+            <div class="logo">
+                <a href="index.html" style="font-size: 1.8rem; font-weight: bold; color: #FFA07A; text-decoration: none;">ZAIKA</a>
+            </div>
+            <ul>
+                <li class="item"><a href="index.html" style="background-color: var(--primary-color); border-radius: 5px;">Home</a></li>
+                <li class="item"><a href="cuisines.html">Menu</a></li>
+                <li class="item"><a href="services.html">Services</a></li>
+                <li class="item"><a href="aboutus.html">About Us</a></li>
+                <li class="item"><a href="contactus.html">Contact Us</a></li>
+                <li class="item"><a href="login.html">Login</a></li>
+                <li class="item">
+                    <a href="#" id="cart-toggle-btn" style="position: relative;">
+                        🛒 Cart <span id="cart-count-badge" style="background: #C5561A; color: #fff; border-radius: 50%; padding: 2px 7px; font-size: 0.8rem; margin-left: 4px;">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h1>Welcome to ZAIKA</h1>
+        <p id="welcome">"Welcome to a world where every meal is crafted with the freshest ingredients."</p>
+        <p id="wel">At ZAIKA, with just a few clicks, bring the joy of delicious, restaurant-quality dishes right to your doorstep.</p>
+        <button id="btn">
+            <a href="cuisines.html"> Explore Cuisines </a>
+        </button>
+    </section>
+
+    <section id="best-sellers">
+        <h2>Our Best-Selling Dishes</h2>
+        <div class="items-container">
+            <div class="item">
+                <img src="donut.jpeg" alt="Donuts">
+                <h3>Donuts</h3>
+                <span class="price" style="display:block; color:#FFA07A; margin: 5px 0 10px; font-weight:bold;">450 PKR</span>
+                <button class="add-to-cart" data-item="Donuts" data-price="450" style="padding: 8px 15px; font-size: 0.9rem; background: var(--primary-color); color: #fff; border: none; border-radius: 5px; cursor: pointer;">Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="white_karahi.jpg" alt="Paneer White Karahi">
+                <h3>White Karahi</h3>
+                <span class="price" style="display:block; color:#FFA07A; margin: 5px 0 10px; font-weight:bold;">1300 PKR</span>
+                <button class="add-to-cart" data-item="White Karahi" data-price="1300" style="padding: 8px 15px; font-size: 0.9rem; background: var(--primary-color); color: #fff; border: none; border-radius: 5px; cursor: pointer;">Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="sundae.jpeg" alt="Sundae">
+                <h3>Sundae</h3>
+                <span class="price" style="display:block; color:#FFA07A; margin: 5px 0 10px; font-weight:bold;">650 PKR</span>
+                <button class="add-to-cart" data-item="Sundae" data-price="650" style="padding: 8px 15px; font-size: 0.9rem; background: var(--primary-color); color: #fff; border: none; border-radius: 5px; cursor: pointer;">Add to Cart</button>
+            </div>
+            <div class="item">
+                <img src="nuggets.jpeg" alt="Nuggets">
+                <h3>Nuggets</h3>
+                <span class="price" style="display:block; color:#FFA07A; margin: 5px 0 10px; font-weight:bold;">600 PKR</span>
+                <button class="add-to-cart" data-item="Nuggets" data-price="600" style="padding: 8px 15px; font-size: 0.9rem; background: var(--primary-color); color: #fff; border: none; border-radius: 5px; cursor: pointer;">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="owners">
+        <h2>Meet Our Team</h2>
+        <div class="owner-container">
+            <div class="owner">
+                <img src="zainab_siddique.jpg" alt="Zainab Siddique">
+                <h3>Zainab Siddique</h3>
+                <p>Business strategist and food enthusiast ensuring the highest standards.</p>
+            </div>
+            <div class="owner">
+                <img src="malaika.jpg" alt="Malaika Imdad">
+                <h3>Malaika Imdad</h3>
+                <p>Master chef specializing in fusion cuisine, bringing innovative dishes to life.</p>
+            </div>
+            <div class="owner">
+                <img src="farhan.jpg" alt="Farhan Shahid">
+                <h3>Farhan Shahid</h3>
+                <p>Hospitality expert with a passion for creating unforgettable dining experiences.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="attributes">
+        <h2>Why Choose ZAIKA?</h2>
+        <ul class="attributes-list">
+            <li> Authentic and Fresh Ingredients</li>
+            <li> Award-Winning Chefs</li>
+            <li> Fast and Reliable Delivery</li>
+            <li> 100% Customer Satisfaction Guarantee</li>
+            <li> A Wide Variety of Dishes for Every Palate</li>
+        </ul>
+    </section>
+
+    <section id="app-download">
+        <h2>Download Our App</h2>
+        <p>Get the best experience by downloading our mobile app.</p>
+        <div class="download-buttons">
+            <a href="https://www.apple.com/app-store/" target="_blank" class="download-btn">
+                <img src="appstore-logo.svg" alt="Download on the App Store">
+            </a>
+            <a href="https://play.google.com/store" target="_blank" class="download-btn">
+                <img src="googleplay-logo.svg" alt="Get it on Google Play">
+            </a>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 25px 0; background-color: rgba(0, 0, 0, 0.9); color: var(--secondary-color);">
+        <p>&copy; 2026 ZAIKA Food Delights. All Rights Reserved.</p>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+/* General Reset and Variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #f4f6f7; /* Warm primary tone */
+    --secondary-color: #FFA07A; /* Complementary color */
+    --text-color: #ffffff; /* White text for contrast */
+    --box-bg: #1e1e1e; /* Dark background for menu boxes */
+    --box-hover-bg: #946429; /* Hover background */
+}
+
+/* Body Styling */
+body {
+    font-family: 'Barriecito', cursive; /* Cursive font for menu */
+    background-color: #121212; /* Dark background */
+    color: var(--text-color); /* White text */
+    padding: 20px;
+}
+
+/* Header Styling */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #ffe082; /* Light yellow background */
+    width: 100%;
+    color: #ff6f61; /* Tomato red color */
+}
+
+header h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+/* Menu Categories Container */
+.menu-category {
+    margin-top: 40px;
+}
+
+/* Menu Items Grid */
+.menu-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Individual Menu Item Box */
+.menu-item {
+    background-color: var(--box-bg);
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    text-align: center;
+}
+
+.menu-item:hover {
+    transform: translateY(-10px); /* Lift effect */
+    background-color: var(--box-hover-bg); /* Hover effect */
+}
+
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Maintains image aspect ratio */
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.menu-item h3 {
+    font-size: 1.6rem;
+    color: var(--primary-color); /* Warm primary color */
+    margin: 10px 0;
+}
+
+.price {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .menu-items {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-item {
+        width: 90%;
+    }
+}
