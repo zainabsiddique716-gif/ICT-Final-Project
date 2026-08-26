@@ -30,7 +30,7 @@
 }
 body {
     font-family: Arial, sans-serif;
-    background-image: url('contactus.jpg'); /* Replace 'background.jpg' with your image file */
+    background-image: url('images/contactus.jpg'); /* Replace 'background.jpg' with your image file */
     background-size: cover; /* Ensures the image covers the entire page */
     background-position: center; /* Centers the image */
     background-repeat: no-repeat; /* Prevents image repetition */
